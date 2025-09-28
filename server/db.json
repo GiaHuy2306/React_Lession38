@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "id": "2",
+      "studentName": "Nguyễn Văn B",
+      "age": 17,
+      "grade": "11A1"
+    },
+    {
+      "id": "3db0",
+      "studentName": "Huy",
+      "age": 18,
+      "grade": "12A1"
+    },
+    {
+      "id": "8077",
+      "studentName": "Tuấn",
+      "age": 19,
+      "grade": "12A2"
+    }
+  ]
+}
